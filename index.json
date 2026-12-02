@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "blender_van",
+      "name": "Blender Van",
+      "tagline": "Design camper van conversions with a purpose-built layout panel",
+      "version": "0.6.1",
+      "type": "add-on",
+      "maintainer": "Blender Van",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "4.2.0",
+      "permissions": {
+        "files": "Export parts lists, cut lists and build plans",
+        "network": "Optional AI assistant talks to the AI provider you choose"
+      },
+      "tags": [
+        "3D View",
+        "Object",
+        "Modeling"
+      ],
+      "archive_url": "./blender_van-0.6.1.zip",
+      "archive_size": 73705,
+      "archive_hash": "sha256:46afe33fa95e770e9c8c1206de906b7b394dfb5e86a49dd2e8c3b127f3102328"
+    }
+  ]
+}
