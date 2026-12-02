@@ -7,7 +7,7 @@
       "id": "blender_van",
       "name": "Blender Van",
       "tagline": "Design camper van conversions with a purpose-built layout panel",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "type": "add-on",
       "maintainer": "Blender Van",
       "license": [
@@ -23,9 +23,9 @@
         "Object",
         "Modeling"
       ],
-      "archive_url": "./blender_van-0.6.2.zip",
-      "archive_size": 73809,
-      "archive_hash": "sha256:d5c33a1230a4f59eabd65e2a1a8893c8c0a88485ec633fe4953e2f6fb5215570"
+      "archive_url": "./blender_van-0.6.3.zip",
+      "archive_size": 74567,
+      "archive_hash": "sha256:6713190175c7d0d037529e9d8dc7f97d03c9081729a0a971119b5f1474110526"
     }
   ]
 }
